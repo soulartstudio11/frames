@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soul Art Studio</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background:url("b.jpg"); no-repeat center center fixed;
+      background-size: cover;
+      color: #333;
+      line-height: 1.6;
+      position: relative;
+    }
+    /* Overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(255, 255, 255, 0.2);
+      z-index: -1;
+    }
+    header {
+      background: rgba(255,255,255,0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      gap: 15px;
+      border-bottom: 2px solid #e6e6e6;
+    }
+    header img {
+      height: 60px;
+      width: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 42px;
+      font-family: 'Great Vibes', cursive; /* Alexis style font */
+      font-weight: normal;
+      background: linear-gradient(90deg, #007BFF, #00C6FF);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: 1px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+    .gallery-item {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s ease;
+    }
+    .gallery-item:hover {
+      transform: scale(1.03);
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .gallery-item button {
+      margin: 12px 0;
+      padding: 10px 16px;
+      border: none;
+      border-radius: 8px;
+      background: #007BFF;
+      color: #fff;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .gallery-item button:hover {
+      background: #0056b3;
+    }
+    .description {
+ 
+  padding: 20px;
+  max-width: 800px;
+  margin: 20px auto;
+  
+ 
+  font-size: 20px; /* 🔥 increase this value */
+  line-height: 1.4; /* makes text more readable */
+}
+ .description h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: 'Great Vibes', cursive;
+  font-size: 50px;
+  color: #003366; /* dark blue */
+}
+.description h2 {
+  color: light green; /* dark gray */
+  font-size: 28px;
+  text-align: center;
+}
+
+.description h4 {
+  color: #000; /* black */
+  font-size: 22px;
+}
+    .description p {
+      text-align: justify;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Replace with your own logo -->
+    <img src="s.png" alt="Soul Art Studio Logo">
+    <h1>Soul Art Studio</h1>
+  </header>
+
+  <section class="gallery">
+ <div class="gallery-item">
+      <img src="photo.jpeg" alt="Frame 1">
+       <a href="nor.html"><button>View More</button></a>
+    </div>
+    <div class="gallery-item">
+      <img src="pencil.jpeg" alt="Frame 1">
+     <a href="pencil.html"><button>View More</button></a>
+    </div>
+    <div class="gallery-item">
+      <img src="join.jpeg" alt="Frame 2">
+       <a href="join.html"><button>View More</button></a>
+    </div>
+    
+  </section>
+ <section class="description">
+<div align='center'>
+<h1> Frames by Soul Art Studio</h1>
+
+<p>At Soul Art Studio, we believe that a frame is not just a border for a picture—it is a way to preserve emotions,
+ tell stories, and turn moments into timeless pieces of art. Every frame is crafted with attention to detail,
+ designed to enhance your photo or artwork, and built to last so that your memories stay protected and beautifully displayed.
+</p>
+
+
+
+<h2>✨ Frame Models We Offer</h2>
+
+<h4>🎨 Pencil Sketch Frames</h4>
+
+<p><br>Your favorite photograph is hand-drawn by our artists and converted into a realistic pencil sketch.
+
+Captures every detail—expressions, emotions, and features—with an artistic touch.
+
+Elegant framing enhances the sketch, making it a centerpiece in your home.
+
+Perfect For: Gifting on anniversaries, birthdays, or as décor for art lovers.</p>
+
+
+
+
+
+<h4>💡 LED Frames</h4>
+
+<p><br>A modern and stylish option where your photo is highlighted with LED lighting.
+
+<br>Creates a soft glow that makes the frame look stunning both in daylight and at night.
+
+<br>Available in different designs to suit bedrooms, living rooms, or gifting needs.
+
+<br>Perfect For: Couples, weddings, or anyone who loves unique décor.</p>
+
+
+
+
+
+<h4>🖼️ Photo Join Frames</h4>
+
+<p><br>Multiple photos combined into a single creative collage.
+
+<br>Designed to tell your story—whether it’s a journey, a friendship, or a relationship.
+
+<br>Each photo is arranged with care, ensuring a balanced and beautiful design.
+
+<br>Perfect For: Family collages, couple memories, friends’ group photos, or travel stories.</p>
+
+
+
+
+
+<h4>✍️ Personalized Frames</h4>
+
+<p><br>Add your own touch with names, dates, quotes, or heartfelt messages.
+
+<br>Can be paired with photos, sketches, or collages for a unique style.
+
+<br>Makes the frame not just a decoration, but a keepsake filled with meaning.
+
+<br>Perfect For: Weddings, anniversaries, milestone achievements, or gifts with a personal message.</p>
+
+
+
+<h4>📏 Available Sizes</h4>
+
+<p>We offer a range of sizes to fit every need:
+
+<br>A3 – Ideal for statement wall pieces or décor highlights.
+
+<br>A4 – The most popular size, perfect for walls or tabletops.
+
+<br>A5 – Great for gifting and personal keepsakes.
+
+<br>A6 – Cute and handy, perfect for desks and side tables.
+
+<br>Mini – Tiny yet meaningful, ideal for travel memories, pocket keepsakes, or small décor corners.</p>
+
+
+
+
+
+<h4>💰 Pricing</h4>
+
+<p><br>Prices vary depending on the size and model (Pencil Sketch, LED, Photo Join, Personalized).
+
+<br>Larger sizes and specialty frames like LED are priced higher.
+
+<br>Smaller sizes including Mini are budget-friendly and great for gifting in bulk.
+
+<br>DM us on Instagram for the latest pricing and offers.</p>
+
+
+
+
+
+<h4>🎁 Best Uses & Occasions</h4>
+
+<p><br>Birthdays: Give a meaningful gift that will be remembered forever.
+
+<br>Anniversaries: Celebrate love with sketches, collages, or personalized designs.
+
+<br>Weddings: A creative keepsake for newlyweds to treasure their special day.
+
+<br>Home Décor: Add beauty and warmth to your walls, shelves, or tables.
+
+<br>Corporate Gifting: A professional yet personal option for colleagues or clients.</p>
+
+
+
+
+
+<h4>✨ Why Choose Soul Art Studio Frames?</h4>
+
+<p><br>Handmade & Customizable – Every frame is made to order, designed exactly as you want.
+
+<br>Premium Materials – Strong, durable, and built to last.
+
+<br>All-India Delivery – Safe and secure shipping to your doorstep.
+
+<br>Made with Love – Each frame is crafted with care to turn your memories into art.</p>
+
+
+
+<p>
+
+<br>💖 With Soul Art Studio, you don’t just frame a photo—you frame a memory.
+<br>Choose your size, pick your model, and let us craft something unforgettable for you.</p>
+
+
+</div>
+
+  </section>
+  
+
+</body>
+</html>
